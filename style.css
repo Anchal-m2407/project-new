@@ -1,0 +1,279 @@
+/* button {
+    color:red;
+}
+
+#heading {
+    color:green;
+}
+
+#heading {
+    color:red;
+}
+
+.myclass {
+    color:brown;
+}* {
+    color:green;
+} */
+/* 
+p {
+    text-align: start;
+}
+
+a {
+    text-decoration: none;
+}
+
+#one {
+    font-family: arial;
+}
+
+#two {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+} */
+
+  /* #one {
+    font-size: 16px;
+    line-height: normal;
+    text-transform: none;
+}
+
+#three {
+    font-size: 10px;
+} */
+
+   /* div {
+    height: 100px;
+    width: 100px;
+    background-color: aquamarine; */
+    /* border-width: 2px;
+    border-style: solid;
+    border-color: brown; */
+    /* border:2px solid brown; */
+    /* border-radius: 50%; */
+    /* padding-left: 25px;
+    padding-right: 25px; */
+    /* padding: 25px; */
+    /* margin-top: 50px;
+    margin-bottom: 50px; */
+    /* margin: 25px; */
+  /* } */ 
+
+
+  /* h1 {
+    height: 50px;
+    width: 200px;
+    background-color:yellowgreen;
+    /* border-width: 3px;
+    border-style: dashed;
+    border-color: black; */
+    /* border: 3px dashed black;
+    text-align: center;
+}
+ */ 
+
+  /* div {
+    background-color: azure;
+    display: inline;
+  } */
+
+  /* button {
+    display: block;
+  } */
+
+  /* div {
+    width: 100px;
+    height: 100px;
+    margin: 25px;
+    padding: 25px;
+    display: inline-block;
+}
+
+#box1{
+    background-color: rgba(0,0,255,0.5);
+}
+
+#box2{
+    background-color: rgba(0,0,255,0.25);
+}
+
+#box3{
+    background-color: rgba(0,0,255,1);
+} */
+
+  /* #box2 {
+    display: none;
+} */
+
+  /* #box1 {
+    height: 100px;
+    width: 200px;
+    background-color: green;
+    font-size: 10px;
+}
+
+#box2 {
+    
+    width: 30%; 
+    background-color: yellow;
+    margin-left: 10% ;
+    font-size: 2em;
+    width: 5rem;
+    height: 100vh;
+} */
+
+  /* div {
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+    border: 2px solid black;
+    display: inline-block;
+
+}
+
+   
+#box1 {
+    background-image: url("sunset.jpg");
+    background-size: cover;
+}
+
+    */
+
+ /* body {
+    text-align: center;
+}
+
+div {
+    height: 100px;
+    width: 50px;
+    display: inline-block;
+    border: 2px solid black;
+}
+
+#container {
+    width: 700px;
+    height: 300px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    /* flex-wrap: wrap; */
+     /* align-items: flex-start;  */
+    /* align-content: flex-end; */
+
+
+ /* #box1 {
+    background-color: aqua;
+    flex-grow: 1;
+    
+}
+
+#box2 {
+    background-color: pink;
+    height: 200px;
+    flex-grow: 2;
+    
+}
+
+#box3 {
+    background-color: darkkhaki;
+    height: 75px;
+}
+
+#box4 {
+    background-color: indianred;
+}
+
+#box5 {
+    background-color: slateblue;
+} */
+
+/* div {
+    height: 50px;
+    width: 50px;
+    background-color: pink;
+ } 
+ 
+ @media (width: 600px) {
+    div {
+    background-color: red;
+ }
+
+ }
+
+@media (min-width: 600px) {
+    div {
+        background-color: green;
+    }
+}
+
+@media (min-width: 200px) and (max-width: 300px){
+    div {
+        background-color: blue;
+    }
+} */
+
+div {
+    height: 100px;
+    width: 100px;
+    /* border-radius: 50%; */
+    background-color: aquamarine;
+    border: 2px solid black;
+    position: absolute;
+    top: 100px;
+    left: 100px;
+    /* transition-property: all;
+    transition-duration: 2s;
+    transition-timing-function: ease-in;
+    transition-delay: 1s; */
+    /* transition: all 2s ease-in 1s; */
+    /* transform: rotate(360deg); */
+    /* rotate: x 180deg; */
+    /* transition: all 2s ease-in ; */
+    /* animation-name: colorAnimat;
+    animation-duration: 2s; */
+    /* animation-timing-function: ease-in; */
+    /* animation-delay: 0s; */
+    /* animation-iteration-count: infinite;
+    animation-direction: alternate;  */
+    animation: colorAnimat 4s ease-in 1s infinite normal;
+    
+}
+
+@keyframes colorAnimat {
+    /* from {
+        left: 0px;
+        background-color: yellow;}
+     to{
+        left: 200px; 
+        background-color: red;}  */
+        0% {
+        left: 0px;
+        background-color: yellow;
+    }
+        50% {
+            background-color: blue;
+        }
+     100% {
+        left: 200px; 
+        background-color: red;
+    } 
+    
+    
+}
+
+div:hover {
+    /* background-color: red;
+    color: black;
+    font-size: 20px; */
+    /* transform: rotate(180deg);*/
+    /* transform: translate(100px, 80px);*/
+    /* transform: skew(45deg); */
+}
+     
+
+/* div:active {
+    background-color: pink;
+} */
+
+
+
